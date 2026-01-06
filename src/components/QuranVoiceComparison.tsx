@@ -316,7 +316,8 @@ export const QuranVoiceComparison: React.FC = () => {
                   return renderHiddenModeWord(
                     word,
                     index,
-                    isRevealed && (isListening || transcript),
+                    // Use !! to force the transcript string into a boolean
+                    isRevealed && (isListening || !!transcript),
                   );
                 })}
               </div>
